@@ -64,6 +64,12 @@ namespace BMI
 
 
         }
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
+        /// <returns></returns>
 
         private bool ComboBox_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
