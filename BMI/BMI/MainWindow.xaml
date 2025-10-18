@@ -1,0 +1,56 @@
+﻿<Window x:Class="BMI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:BMI"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="1250">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition />
+
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+            <RowDefinition/>
+
+        </Grid.RowDefinitions>
+        <Label Grid.Row="0" Grid.Column="0" Margin="10,0,0,0" HorizontalAlignment="Left" VerticalAlignment="Center" FontFamily="Bahnschrift SemiLight" FontSize="22">Пол:</Label>
+        <ComboBox Name="ComboBox" Grid.Row="1" Width="218" Height="25" HorizontalAlignment="left" VerticalAlignment="Center" FontFamily="Bahnschrift SemiLight" FontSize="18">
+            <ComboBoxItem>Мужчина</ComboBoxItem>
+            <ComboBoxItem>Женщина</ComboBoxItem>
+            <ComboBoxItem>Не определено</ComboBoxItem>
+        </ComboBox>
+        <Label Grid.Row="2" Grid.Column="0" HorizontalAlignment="Left" VerticalAlignment="Center" FontFamily="Bahnschrift SemiLight" FontSize="22">Возраст:</Label>
+        <TextBox Name="Age" BorderBrush="Black" Grid.Row="3"  Width="218" Height="25" HorizontalAlignment="Left" FontFamily="Bahnschrift SemiLight" FontSize="19"></TextBox>
+        <Label Grid.Row="4" Grid.Column="0"  HorizontalAlignment="Left" VerticalAlignment="Center" FontFamily="Bahnschrift SemiLight" FontSize="22">Вес(КГ):</Label>
+        <TextBox Name="weight" BorderBrush="Black" Grid.Row="5"  Width="218" Height="25" HorizontalAlignment="Left" FontFamily="Bahnschrift SemiLight" FontSize="19"/>
+        <Label Grid.Row="6" Grid.Column="0"  HorizontalAlignment="Left" VerticalAlignment="Center" FontFamily="Bahnschrift SemiLight" FontSize="22">Рост(См):</Label>
+        <TextBox Name="height" BorderBrush="Black" Grid.Row="7"  Width="218" Height="25" HorizontalAlignment="Left" FontFamily="Bahnschrift SemiLight" FontSize="19"/>
+        <Button x:Name="Input" BorderBrush="Black" Grid.Row="9" FontSize="18" FontFamily="Bahnschrift SemiLight">Рассчитать</Button>
+
+        
+
+        <Label Grid.Row="0" Grid.Column="1" HorizontalAlignment="Left" VerticalAlignment="Center" FontFamily="Bahnschrift SemiLight" FontSize="22">Ваш ИМТ:</Label>
+        <TextBlock Name="BML" Grid.Row="1"  Grid.Column="1" Margin="6"   HorizontalAlignment="left" FontFamily="Bahnschrift SemiLight" FontSize="22"></TextBlock>
+        <Label Grid.Row="2" Grid.Column="1"  HorizontalAlignment="Left" VerticalAlignment="Center" FontFamily="Bahnschrift SemiLight" FontSize="22">Состояние здоровья:</Label>
+        <TextBlock Name="power" Grid.Row="3"  Grid.Column="1" Margin="6"   HorizontalAlignment="left" FontFamily="Bahnschrift SemiLight" FontSize="22"></TextBlock>
+        <Label Grid.Row="4" Grid.Column="1"   HorizontalAlignment="Left" VerticalAlignment="Center" FontFamily="Bahnschrift SemiLight" FontSize="22">Необходимые действия:</Label>
+        <TextBlock Name="move" Grid.Row="5" Grid.Column="1" Margin="6"  HorizontalAlignment="left" FontFamily="Bahnschrift SemiLight" FontSize="22"></TextBlock>
+        
+
+    </Grid>
+    
+
+</Window>
