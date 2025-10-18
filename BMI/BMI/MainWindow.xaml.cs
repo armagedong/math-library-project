@@ -40,7 +40,7 @@ namespace BMI
                 power.Text = "Bдеальный вес, риски для здоровья минимальны.";
                 move.Text = "Нет";
             }
-                
+            //ghjdthtregdjfgbjdfg
             else if (bml > 25 && bml < 30)
             {
                 power.Text = "Наличие лишнего веса; для активных мужчин до 27 – это может быть нормой, но для большинства людей рекомендуется стремление к норме.";
@@ -79,6 +79,7 @@ namespace BMI
             else
                 return false;
         }
+        
         
 
     }
