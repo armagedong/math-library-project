@@ -79,6 +79,10 @@ namespace BMI
             else
                 return false;
         }
+        private bool abc(bool a)
+        {
+            return a;
+        }
         
         
 
