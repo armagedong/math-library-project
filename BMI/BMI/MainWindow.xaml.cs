@@ -79,6 +79,8 @@ namespace BMI
             else
                 return false;
         }
+
+        public void abc() => MessageBox.Show("nnejfnejnerg");
         
         
 
