@@ -25,6 +25,11 @@ namespace BMI
             Input.Click += Input_Click;
             
         }
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
 
         private void Input_Click(object sender, RoutedEventArgs e)
         {
